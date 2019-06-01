@@ -29,4 +29,4 @@
 | materials     | string  | true       |                      |
 | higher_levels | string  | false      |                      |
 | description   | string  | false      |                      |
-|               |         |            |                      |
+
