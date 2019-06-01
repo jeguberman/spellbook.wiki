@@ -14,7 +14,7 @@
 * Users can have multiple characters. Characters don't really do anything except provide organization for spells and spell books.
 
 
-Bonus features
+# Bonus features
 ## 1. More Stats for characters. 
 * Base stats, proficiency and level to automatically calculate spell related numbers (spells per day, spells known, spell save dc, etc)
 ## 2. All fundamental stats for characters
